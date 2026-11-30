@@ -47,6 +47,7 @@ ln -srf prez-framework/_tooling/layouts/* $slides/layouts/
 ln -srf prez-framework/_tooling/.nojekyll $path/.nojekyll
 ln -srf prez-framework/_tooling/.markdownlint.yaml $path/.markdownlint.yaml
 ln -srf prez-framework/_tooling/.prettierrc $path/.prettierrc
+ln -srf prez-framework/_tooling/.nvmrc $slides/.nvmrc
 
 ln -srf prez-framework/_github $path/.github
 cp prez-framework/.gitignore $path/.gitignore

@@ -1,2 +1,4 @@
-onlyBuiltDependencies:
-  - playwright-chromium
+allowBuilds:
+  esbuild: true
+  playwright-chromium: true
+minimumReleaseAge: 10080
