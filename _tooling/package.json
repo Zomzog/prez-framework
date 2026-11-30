@@ -2,13 +2,14 @@
     "name": "no-name",
     "type": "module",
     "private": true,
+    "packageManager": "pnpm@12.23.0",
     "scripts": {
         "build": "slidev build",
         "dev": "slidev --open",
         "export": "slidev export"
     },
     "dependencies": {
-        "@slidev/cli": "^53.2.1",
+        "@slidev/cli": "^53.1.0",
         "@slidev/theme-default": "latest",
         "@slidev/theme-seriph": "latest",
         "@types/seedrandom": "^3.0.8",
